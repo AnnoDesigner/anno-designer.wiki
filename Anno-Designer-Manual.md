@@ -32,7 +32,7 @@ Select a saved layout you have saved, by browsing through the folders.<br/>
 `If you used it ones to open a layout, it goes to the last used folder the next time.`
 ##### Save/Save As:<br/>
 This will let you save you loaded and changed Layout directly. If you use this on a freshly made Layout, he will ask you to give a name for the file, like you use 'Save As'. If you use 'Save As' on a loaded/changed Layout, you can give it an other name.<br/>
-`If you used it ones to save a layout, it goes to the last used folder the next time.<br/>`
+`If you used it ones to save a layout, it goes to the last used folder the next time.`<br/>
 [Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
 #### Extra Menu: In this menu you will find the following commands:<br/>
 ##### Normalize:
