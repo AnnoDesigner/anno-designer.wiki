@@ -18,6 +18,7 @@ Installation and downloading text
 #### Special Rotating (new):
 #### Moving Buildings:
 #### Moving Grid:
+#### Self created objects:
 ***
 # Deleting Objects:
 #### Single Object Deletion:
