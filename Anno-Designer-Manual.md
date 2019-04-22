@@ -2,7 +2,7 @@
 
 The Anno Designer is a windows based standalone application to make building layouts, similar to the ones you can find on the Wiki/Fandom Production Layouts pages for different Anno versions, e.g [https://anno1800.fandom.com/wiki/Production_layouts](https://anno1800.fandom.com/wiki/Production_layouts).
  
-The original creator Jc.Bernack stopped development of this application in 2013, and we have picked this up since the launch of Anno 1800. We have made many improvements, and we hope you enjoy using the application. Please report any [issues](https://github.com/AgmasGold/anno-designer/issues) on this github, and we'll be happy to help.
+The original creator Jc.Bernack stopped development of this application in 2013, and we have picked this up since the launch of Anno 1800. We have made many improvements, and we hope you enjoy using the application. Please report any [issues](https://github.com/AgmasGold/anno-designer/issues), and we'll be happy to help.
 ***
 
 # Installation:
