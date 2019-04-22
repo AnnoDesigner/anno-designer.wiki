@@ -6,7 +6,13 @@ The Anno Designer is a windows based standalone program to make building layouts
 First we made the presets.json file working for separate Anno versions, and the official creator Jc.Bernack stopped in 2013 to develop this application further and so we picked it up to modify the application now (2019), sins the launch of Anno 1800. We made many improvements in the last couple of weeks, and we are on a point to make this Manual, to explain the features of this application.
 ***
 # Installation:
-Installation and downloading text
+First you need to download the latest version of the Anno Designer, in this case the AnnoDesignerV8.1.zip that can be found [here](https://github.com/AgmasGold/anno-designer/releases). You have to scroll down a bit sometimes, because of the presets updates.
+
+Then you unpack the zip file into a folder, like C:\Program Files (x86), it will automatic create the folder for the Anno Designer. When you have done that, go through windows explorer to C:\Program Files (x86)\Anno Designer v8.1\ and select the AnnoDesigner.exe with your right mouse button and choice 'Copy to...' > 'Desktop (shortcut)', a shortcut is made.
+
+If there are a bunch of Presets updates on top of the Anno Designer you have downloaded, then download the Latest released version of presets.json, and copy the file to your Anno Designer folder, and choice 'yes' when he want to overwrite the file.
+
+#### Note: If there are no updates of presets above the Anno Designer, then you have the latest preset version already.
 ***
 # Basics:
 #### Special Buildings:
@@ -28,6 +34,6 @@ Installation and downloading text
 #### Saving:
 #### Loading:
 ***
-## Copyrights and legals:
+## Copyrights and Legal notes:
 
 ## Thanks to:
