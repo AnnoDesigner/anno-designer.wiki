@@ -29,7 +29,7 @@ This will let you save you loaded and changed Layout directly. If you use this o
 
 #### Extra Menu: In this menu you will find the following commands:<br/>
 ##### Normalize:
-When you have moved the grid around, and placed objects are left outside the canvas or you have a lot of empty grid above or left of your objects, the grid will bring that back to one empty row and and one empty column started from the left upper side of he canvas
+When you have moved the grid around, an objects are left outside the canvas or you have a lot of empty grid above or left of your objects, the command will bring that back to one empty row and and one empty column started from the left upper side of the canvas grid.
 ##### Reset Zoom:
 This will bring back the standard canvas zoom value, that is set in the program.<br/>
 `This standard number can not be changed by users`
