@@ -32,8 +32,8 @@ Select a saved layout you have saved, by browsing through the folders.<br/>
 `If you used it ones to open a layout, it goes to the last used folder the next time.`
 ##### Save/Save As:<br/>
 This will let you save you loaded and changed Layout directly. If you use this on a freshly made Layout, he will ask you to give a name for the file, like you use 'Save As'. If you use 'Save As' on a loaded/changed Layout, you can give it an other name.<br/>
-`If you used it ones to save a layout, it goes to the last used folder the next time.`
-
+`If you used it ones to save a layout, it goes to the last used folder the next time.<br/>`
+[Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
 #### Extra Menu: In this menu you will find the following commands:<br/>
 ##### Normalize:
 When you have moved the grid around, an objects are left outside the canvas or you have a lot of empty grid above or left of your objects, the command will bring that back to one empty row and and one empty column started from the left upper side of the canvas grid.
@@ -45,8 +45,8 @@ This will register the file extension <`*.ad`> to your windows registry, so you 
 **`NOTE: When installing an newer version of the Anno Designer or delete`<br/>
 `the Anno Designer, use the "Unregister File Extension" first.`**
 ##### Unregister File Extensions:
-This will unregister the file extension <`*.ad`> from your windows registry and you must open the layouts within the Anno Designer program.
-
+This will unregister the file extension <`*.ad`> from your windows registry and you must open the layouts within the Anno Designer program.<br/>
+[Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
 
 #### Special Buildings:
 ***
