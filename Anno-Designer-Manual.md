@@ -19,7 +19,7 @@ If there are a bunch of Presets updates on top of the Anno Designer you have dow
 ![The Upper Menu](https://i.imgur.com/v40gEhk.png)
 #### File Menu: In this menu you will find the following commands:<br/>
 ##### New Canvas:<br/>
-This will clear your grid, you can not undo this action so save your layout first.
+This will clear your grid, you can not undo this action so, save your layout first.
 ##### Open (or Load):<br/>
 Select a saved layout you have saved, by browsing through the folders.<br/>
 `If you used it ones to open a layout, it goes to the last used folder the next time.`
@@ -34,8 +34,11 @@ When you have moved the grid around, an objects are left outside the canvas or y
 This will bring back the standard canvas zoom value, that is set in the program.<br/>
 `This standard number can not be changed by users`
 ##### Register File Extensions:
-
+This will register the file extension <*.ad> to your windows registry, so you can open the layouts directly from your windows explorer, with the Anno Designer.<br/>
+`NOTE: When installing an newer version of Anno Designer or delete the Anno Designer,`<br/>
+`      use the "Unregister File Extension" first.`
 ##### Unregister File Extensions:
+
 
 #### Special Buildings:
 ***
