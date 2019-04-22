@@ -22,10 +22,10 @@ If there are a bunch of Presets updates on top of the Anno Designer you have dow
 This will clear your grid, you can not undo this action so save your layout first.
 ##### Open (or Load):<br/>
 Select a saved layout you have saved, by browsing through the folders.<br/>
-`If you used it ones to open a layout, it goes to the last used folder the next time when open a other layout.`
+`If you used it ones to open a layout, it goes to the last used folder the next time.`
 ##### Save/Save As:<br/>
 This will let you save you loaded and changed Layout directly. If you use this on a freshly made Layout, he will ask you to give a name for the file, like you use 'Save As'. If you use 'Save As' on a loaded/changed Layout, you can give it an other name.<br/>
-`If you used it ones to save a layout, it goes to the last used folder the next time when save a other layout.`
+`If you used it ones to save a layout, it goes to the last used folder the next time.`
 
 
 #### Special Buildings:
