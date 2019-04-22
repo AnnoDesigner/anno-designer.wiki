@@ -18,7 +18,7 @@ Then you unpack the zip file into a folder, like C:\Program Files (x86), it will
 If there are a bunch of Presets updates on top of the Anno Designer you have downloaded, then download the Latest released version of presets.json, and copy the file to your Anno Designer folder, and choice 'yes' when he want to overwrite the file.
 
 **`Note: If there are no updates of presets above the Anno Designer, then you have the latest preset version already.`**<br/>
-[Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
+[[Top]](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
 ***
 **_`The following images may not corresponding with the current program`_**
 # Basics:
