@@ -1,3 +1,7 @@
+`----------------------------------------------------`<br/>
+`-------- This document is still in progress --------`<br/>
+`----------------------------------------------------`<br/>
+
 # Welcome to Anno Designer Manual 
 
 The Anno Designer is a windows based standalone program to make building layouts, similar to the ones you can find on the Wiki/Fandom Production Layouts pages for divers Anno version, like https://anno1800.fandom.com/wiki/Production_layouts.
@@ -47,8 +51,7 @@ This will register the file extension <`*.ad`> to your windows registry, so you 
 `the Anno Designer, use the "Unregister File Extension" first.`**
 ##### Unregister File Extensions:
 This will unregister the file extension <`*.ad`> from your windows registry and you must open the layouts within the Anno Designer program.<br/>
-[Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
-
+[Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)          
 #### Special Buildings:
 ***
 # Placing Objects and Grid use:
