@@ -4,6 +4,9 @@ The Anno Designer is a windows based standalone program to make building layouts
 
 First we made the presets.json file working for separate Anno versions, and the official creator Jc.Bernack stopped in 2013 to develop this application further and so we picked it up to modify the application now (2019), sins the launch of Anno 1800. We made many improvements in the last couple of weeks, and we are on a point to make this Manual, to explain the features of this application.
 ***
+### Chapters : 
+[Instalation](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual/_edit#installation) || [Basics](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual/_edit#basics)
+***
 # Installation:
 First you need to download the latest version of the Anno Designer, in this case the AnnoDesignerV8.1.zip that can be found [here](https://github.com/AgmasGold/anno-designer/releases). You have to scroll down a bit sometimes, because of the presets updates.
 
@@ -34,10 +37,11 @@ When you have moved the grid around, an objects are left outside the canvas or y
 This will bring back the standard canvas zoom value, that is set in the program.<br/>
 `This standard number can not be changed by users`
 ##### Register File Extensions:
-This will register the file extension <*.ad> to your windows registry, so you can open the layouts directly from your windows explorer, with the Anno Designer.<br/>
-`NOTE: When installing an newer version of Anno Designer or delete the Anno Designer,`<br/>
-`      use the "Unregister File Extension" first.`
+This will register the file extension <`*.ad`> to your windows registry, so you can open the layouts directly from your windows explorer and automatically starts the Anno Designer program.<br/>
+**`NOTE: When installing an newer version of the Anno Designer or delete`<br/>
+`the Anno Designer, use the "Unregister File Extension" first.`**
 ##### Unregister File Extensions:
+This will unregister the file extension <`*.ad`> from your windows registry and you must open the layouts within the Anno Designer program.
 
 
 #### Special Buildings:
