@@ -4,13 +4,13 @@
 
 # Welcome to Anno Designer Manual 
 
-The Anno Designer is a windows based standalone program to make building layouts, similar to the ones you can find on the Wiki/Fandom Production Layouts pages for divers Anno version, like https://anno1800.fandom.com/wiki/Production_layouts.
+The Anno Designer is a windows-based standalone application used to create building layouts, similar to the ones you can find on the Wiki/Fandom Production Layouts pages for different Annon versions e.g [https://anno1800.fandom.com/wiki/Production_layouts](https://anno1800.fandom.com/wiki/Production_layouts).
 
-First we made the presets.json file working for separate Anno versions, and the official creator Jc.Bernack stopped in 2013 to develop this application further and so we picked it up to modify the application now (2019), sins the launch of Anno 1800. We made many improvements in the last couple of weeks, and we are on a point to make this Manual, to explain the features of this application.
+The original creator Jc.Bernack stopped development of this application in 2013, and we have subsequently picked it up (2019) since the launch of Anno 1800. We made many improvements so far, and hope to make many more in future. Please enjoy the application, and log any [issues] you find so we may improve the application.
 ***
 ### Contents: 
 
-> 1. #### [Installation](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#installation-1)
+> 1. #### [Installation](#installation-1)
 > 1. #### [Basic Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#basic-menu-1)
 >     1. ###### [File Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#file-menu-in-this-menu-you-will-find-the-following-commands)
 >     1. ###### [Extra Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#extra-menu-in-this-menu-you-will-find-the-following-commands)
