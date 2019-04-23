@@ -2,7 +2,7 @@
 `-------- This document is still in progress --------`<br/>
 `----------------------------------------------------`<br/>
 
-# Welcome to Anno Designer Manual 
+# Welcome to the Anno Designer Help Manual
 
 The Anno Designer is a windows-based standalone application used to create building layouts, similar to the ones you can find on the Wiki/Fandom Production Layouts pages for different Annon versions e.g [https://anno1800.fandom.com/wiki/Production_layouts](https://anno1800.fandom.com/wiki/Production_layouts).
 
