@@ -10,10 +10,10 @@ First we made the presets.json file working for separate Anno versions, and the 
 ***
 ### Contents: 
 
-> 1. ### [Installation](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#installation-1)
-> 1. ### [Basic Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#basic-menu-1)
->     1. ##### [File Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#file-menu-in-this-menu-you-will-find-the-following-commands)
->     1. ##### [Extra Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#extra-menu-in-this-menu-you-will-find-the-following-commands)
+> 1. #### [Installation](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#installation-1)
+> 1. #### [Basic Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#basic-menu-1)
+>     1. ###### [File Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#file-menu-in-this-menu-you-will-find-the-following-commands)
+>     1. ###### [Extra Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#extra-menu-in-this-menu-you-will-find-the-following-commands)
 ***
 # Installation:
 First you need to download the latest version of the Anno Designer, in this case the AnnoDesignerV8.1.zip that can be found [here](https://github.com/AgmasGold/anno-designer/releases). You have to scroll down a bit sometimes, because of the presets updates.
@@ -51,7 +51,16 @@ This will register the file extension <`*.ad`> to your windows registry, so you 
 ##### Unregister File Extensions:
 This will unregister the file extension <`*.ad`> from your windows registry and you must open the layouts within the Anno Designer program.<br/>
 [Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)          
-#### Special Buildings:
+***
+# Preset Menu:
+Explain view of the menu
+(see for working the content 'Placing Objects and Grid use')
+***
+# Building Settings:
+Explain the view of this window
+***
+# Stats Windows:
+Explain the view of this window
 ***
 # Placing Objects and Grid use:
 #### Pick & Placing:
