@@ -11,7 +11,7 @@ First we made the presets.json file working for separate Anno versions, and the 
 ### Contents: 
 
 > 1. ### [Installation](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#installation-1)
-> 1. ### [Basic Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#basics-1)
+> 1. ### [Basic Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#basic-menu-1)
 >     1. ##### [File Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#file-menu-in-this-menu-you-will-find-the-following-commands)
 >     1. ##### [Extra Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#extra-menu-in-this-menu-you-will-find-the-following-commands)
 ***
