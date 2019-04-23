@@ -12,8 +12,8 @@ The original creator Jc.Bernack stopped development of this application in 2013,
 
 > 1. #### [Installation](#installation-1)
 > 1. #### [Basic Menu](#basic-menu-1)
->     1. ###### [File Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#file-menu-in-this-menu-you-will-find-the-following-commands)
->     1. ###### [Extra Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#extra-menu-in-this-menu-you-will-find-the-following-commands)
+>     1. ###### [File Menu](#file-menu-in-this-menu-you-will-find-the-following-commands)
+>     1. ###### [Extra Menu](#extra-menu-in-this-menu-you-will-find-the-following-commands)
 ***
 # Installation:
 First you need to download the latest version of the Anno Designer, in this case the AnnoDesignerV8.1.zip that can be found [here](https://github.com/AgmasGold/anno-designer/releases). You have to scroll down a bit sometimes, because of the presets updates.
