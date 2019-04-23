@@ -10,8 +10,8 @@ The original creator Jc.Bernack stopped development of this application in 2013,
 ***
 ### Contents: 
 
-> 1. #### [Installation](#installation-1)
-> 1. #### [Basic Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#basic-menu-1)
+> 1. #### [Installation](#installation)
+> 1. #### [Basic Menu](#basic-menu-1)
 >     1. ###### [File Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#file-menu-in-this-menu-you-will-find-the-following-commands)
 >     1. ###### [Extra Menu](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#extra-menu-in-this-menu-you-will-find-the-following-commands)
 ***
