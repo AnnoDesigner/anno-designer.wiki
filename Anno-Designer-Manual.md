@@ -26,8 +26,7 @@ If there are a bunch of Presets updates on top of the Anno Designer you have dow
 [Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
 ***
 **_`The following images may not corresponding with the current program`_**
-# Basics:
-#### Upper Menu:<br/>
+# Basic Menu:
 ![The Upper Menu](https://i.imgur.com/v40gEhk.png)
 #### File Menu: In this menu you will find the following commands:<br/>
 ##### New Canvas:<br/>
