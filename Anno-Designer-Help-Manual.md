@@ -14,7 +14,7 @@ The original creator Jc.Bernack stopped development of this application in 2013,
 > 1. #### [Basic Menu](#basic-menu-1)
 >     1. ###### [File Menu](#file-menu-in-this-menu-you-will-find-the-following-commands)
 >     1. ###### [Extra Menu](#extra-menu-in-this-menu-you-will-find-the-following-commands)
->     1. ###### Export Menu
+>     1. ###### [Export Menu](#export-menu-in-this-menu-you-will-find-the-following-commands)
 >     1. ###### Language Menu
 >     1. ###### Manage Stats Menu
 >     1. ###### Help Menu
