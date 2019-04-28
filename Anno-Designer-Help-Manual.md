@@ -22,7 +22,7 @@ The original creator Jc.Bernack stopped development of this application in 2013,
 > 1. #### Presets Menu
 ***
 # Installation:
-First you need to download the latest version of the Anno Designer, in this case the AnnoDesignerV8.1.zip that can be found [here](https://github.com/AgmasGold/anno-designer/releases). You have to scroll down a bit sometimes, because of the presets updates.
+First you need to download the latest version of the Anno Designer, in this case the AnnoDesignerV8.2.zip that can be found [here](https://github.com/AgmasGold/anno-designer/releases). You have to scroll down a bit sometimes, because of the presets update(s).
 
 Then you unpack the zip file into a folder, like C:\Program Files (x86), it will automatic create the folder for the Anno Designer. When you have done that, go through windows explorer to C:\Program Files (x86)\Anno Designer v8.1\ and select the AnnoDesigner.exe with your right mouse button and choice 'Copy to...' > 'Desktop (shortcut)', a shortcut is made.
 
@@ -56,7 +56,8 @@ This will register the file extension <`*.ad`> to your windows registry, so you 
 `the Anno Designer, use the "Unregister File Extension" first.`**
 ##### Unregister File Extensions:
 This will unregister the file extension <`*.ad`> from your windows registry and you must open the layouts within the Anno Designer program.<br/>
-[Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)          
+[Top](https://github.com/AgmasGold/anno-designer/wiki/Anno-Designer-Manual#welcome-to-anno-designer-manual)
+#### Export Menu: In this menu you will find the following commands:<br/>
 ***
 # Preset Menu:
 Explain view of the menu
